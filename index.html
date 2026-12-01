@@ -3,25 +3,11 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>One Million Coders | Certificate Verified | MANTEY JOSEPH</title>
+  <title>Startocode · Certificate Verification</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet" />
   <style>
-    :root {
-      --primary: #703c97;
-      --accent: #f26924;
-      --gold: #fbbf17;
-      --bg: #f6f7fb;
-      --card: #ffffff;
-      --text: #1f2937;
-      --muted: #6b7280;
-      --ok-bg: #ecfdf5;
-      --ok-border: #10b981;
-      --ok-text: #065f46;
-      --bad-bg: #fef2f2;
-      --bad-border: #ef4444;
-      --bad-text: #991b1b;
-      --border: #e5e7eb;
-    }
-
     * {
       box-sizing: border-box;
       margin: 0;
@@ -29,227 +15,199 @@
     }
 
     body {
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-      background-color: var(--bg);
-      color: var(--text);
-      min-height: 100vh;
+      font-family: 'Poppins', -apple-system, BlinkMacSystemFont, sans-serif;
+      background-color: #f3f5f9;
       display: flex;
-      align-items: center;
       justify-content: center;
-      padding: 24px;
+      min-height: 100vh;
+      padding: 0 16px;
+      color: #1a202c;
     }
 
     .card {
-      background: var(--card);
       width: 100%;
-      max-width: 580px;
-      border-radius: 16px;
-      box-shadow: 0 12px 32px rgba(0, 0, 0, 0.08);
+      max-width: 440px;
+      background-color: #ffffff;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.04);
       overflow: hidden;
-      border: 1px solid var(--border);
+      height: fit-content;
     }
 
-    .top-bar {
-      height: 8px;
-      background: linear-gradient(90deg, var(--primary), var(--accent), var(--gold));
-    }
-
-    .content {
-      padding: 32px 28px;
-    }
-
-    .status-banner {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 12px;
-      background: var(--ok-bg);
-      border: 1px solid var(--ok-border);
-      color: var(--ok-text);
-      padding: 14px 16px;
-      border-radius: 12px;
-      margin-bottom: 22px;
-    }
-
-    .status-banner.invalid {
-      background: var(--bad-bg);
-      border-color: var(--bad-border);
-      color: var(--bad-text);
-    }
-
-    .status-left {
-      display: flex;
-      align-items: center;
-      gap: 10px;
-      font-weight: 700;
-      font-size: 0.95rem;
-    }
-
-    .status-pill {
-      font-size: 0.78rem;
-      font-weight: 800;
-      letter-spacing: 0.05em;
-      text-transform: uppercase;
-      padding: 4px 10px;
-      border-radius: 999px;
-      background: var(--ok-text);
+    /* Header */
+    .header {
+      background-color: #5b2c7c;
       color: #ffffff;
-      flex-shrink: 0;
+      padding: 24px 32px 26px;
     }
 
-    .status-banner.invalid .status-pill {
-      background: var(--bad-text);
+    .header h1 {
+      font-size: 21px;
+      font-weight: 700;
+      line-height: 1.45;
+      letter-spacing: -0.2px;
     }
 
-    h1 {
-      font-size: 1.5rem;
-      color: var(--primary);
-      margin-bottom: 6px;
+    .header .highlight {
+      color: #e6a87c;
     }
 
-    .subtitle {
-      color: var(--muted);
-      font-size: 0.95rem;
-      margin-bottom: 24px;
-    }
-
-    .verdict-box {
-      background: #faf8ff;
-      border-left: 4px solid var(--primary);
-      padding: 14px 16px;
-      border-radius: 8px;
-      margin-bottom: 24px;
-      font-size: 0.93rem;
-      line-height: 1.5;
-    }
-
-    .verdict-box strong {
-      color: var(--primary);
-    }
-
-    .details {
-      border-top: 1px solid var(--border);
-    }
-
-    .row {
+    /* Verification Banner */
+    .status-section {
       display: flex;
-      justify-content: space-between;
-      align-items: flex-start;
-      gap: 16px;
-      padding: 14px 0;
-      border-bottom: 1px solid var(--border);
+      align-items: center;
+      gap: 20px;
+      padding: 28px 32px;
+      border-bottom: 1px solid #eef1f6;
     }
 
-    .label {
-      font-size: 0.85rem;
-      color: var(--muted);
-      font-weight: 500;
+    .check-circle {
+      width: 64px;
+      height: 64px;
+      border-radius: 50%;
+      background-color: #ebf8f1;
+      display: flex;
+      align-items: center;
+      justify-content: center;
       flex-shrink: 0;
     }
 
-    .value {
-      font-size: 0.95rem;
-      font-weight: 600;
-      text-align: right;
-      word-break: break-word;
+    .check-circle svg {
+      width: 28px;
+      height: 28px;
+      stroke: #15803d;
+      stroke-width: 3;
+      fill: none;
+      stroke-linecap: round;
+      stroke-linejoin: round;
     }
 
-    .value.name {
-      color: var(--accent);
-      font-size: 1.05rem;
+    .status-text h2 {
+      color: #15803d;
+      font-size: 21px;
+      font-weight: 700;
+      margin-bottom: 4px;
     }
 
-    .value.mono {
-      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
-      font-size: 0.85rem;
-      background: #f3f4f6;
-      padding: 4px 8px;
-      border-radius: 6px;
-    }
-
-    .note {
-      margin-top: 18px;
-      font-size: 0.8rem;
-      color: var(--muted);
+    .status-text p {
+      color: #64748b;
+      font-size: 15px;
       line-height: 1.45;
     }
 
-    .footer {
-      background: var(--primary);
-      color: #ffffff;
-      padding: 16px 28px;
-      font-size: 0.82rem;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      border-top: 4px solid var(--accent);
+    /* Invalid State */
+    .status-section.invalid .check-circle {
+      background-color: #fef2f2;
     }
 
-    @media (max-width: 480px) {
-      .row {
-        flex-direction: column;
-        gap: 4px;
-      }
-      .value {
-        text-align: left;
-      }
+    .status-section.invalid .check-circle svg {
+      stroke: #dc2626;
+    }
+
+    .status-section.invalid .status-text h2 {
+      color: #dc2626;
+    }
+
+    /* Certificate Details */
+    .details-list {
+      padding: 8px 32px 16px;
+    }
+
+    .detail-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      padding: 20px 0;
+      border-bottom: 1px solid #eef1f6;
+      gap: 16px;
+    }
+
+    .detail-row:last-child {
+      border-bottom: none;
+    }
+
+    .detail-label {
+      color: #64748b;
+      font-size: 13px;
+      font-weight: 500;
+      text-transform: uppercase;
+      letter-spacing: 0.6px;
+      line-height: 1.6;
+      flex-shrink: 0;
+    }
+
+    .detail-value {
+      color: #1e293b;
+      font-size: 16px;
+      font-weight: 600;
+      text-align: right;
+      line-height: 1.55;
+      word-break: break-word;
+    }
+
+    /* Footer */
+    .footer {
+      background-color: #f8fafc;
+      border-top: 1px solid #eef1f6;
+      padding: 20px 32px;
+      text-align: center;
+      color: #64748b;
+      font-size: 13.5px;
+      line-height: 1.6;
     }
   </style>
 </head>
 <body>
   <main class="card">
-    <div class="top-bar"></div>
-    <div class="content">
-      <div class="status-banner" id="status-banner">
-        <div class="status-left">
-          <span id="status-icon">✓</span>
-          <span id="status-title">VERIFIED</span>
-        </div>
-        <span class="status-pill" id="status-badge">VERIFIED</span>
+    <header class="header">
+      <h1>start<span class="highlight">o</span>code &bull; Certificate<br />Verification</h1>
+    </header>
+
+    <section class="status-section" id="status-section">
+      <div class="check-circle" aria-hidden="true">
+        <svg id="status-icon" viewBox="0 0 24 24">
+          <polyline points="20 6 9 17 4 12"></polyline>
+        </svg>
+      </div>
+      <div class="status-text">
+        <h2 id="status-title">Verified &bull; Valid</h2>
+        <p id="status-desc">This certificate was issued by Startocode.</p>
+      </div>
+    </section>
+
+    <section class="details-list">
+      <div class="detail-row">
+        <span class="detail-label">Student</span>
+        <span class="detail-value">MANTEY JOSEPH</span>
       </div>
 
-      <h1>Certificate of Achievement</h1>
-      <p class="subtitle">QR Scan Verification Result</p>
-
-      <div class="verdict-box" id="verdict-text">
-        <strong>VERIFIED:</strong> This certificate record is confirmed authentic for <strong>MANTEY JOSEPH</strong> under the <strong>One Million Coders Program (OMCP)</strong>.
+      <div class="detail-row">
+        <span class="detail-label">Program</span>
+        <span class="detail-value">One Million Coders<br />Program (OMCP)</span>
       </div>
 
-      <div class="details">
-        <div class="row">
-          <span class="label">Status</span>
-          <span class="value" id="result-value">VERIFIED</span>
-        </div>
-        <div class="row">
-          <span class="label">Recipient Name</span>
-          <span class="value name">MANTEY JOSEPH</span>
-        </div>
-        <div class="row">
-          <span class="label">Program</span>
-          <span class="value">One Million Coders Program (OMCP)</span>
-        </div>
-        <div class="row">
-          <span class="label">Track / Proficiency</span>
-          <span class="value">Backend PHP Developer</span>
-        </div>
-        <div class="row">
-          <span class="label">Issue Date</span>
-          <span class="value">18 November 2026</span>
-        </div>
-        <div class="row">
-          <span class="label">Verification ID</span>
-          <span class="value mono" id="cert-id">991dc86d-b78e-4b46-97b2-b9deb127f1b6</span>
-        </div>
+      <div class="detail-row">
+        <span class="detail-label">Course /<br />Path</span>
+        <span class="detail-value">Backend PHP<br />Developer</span>
       </div>
 
-      <p class="note">
-        One million coders verification confirmed.
-      </p>
-    </div>
+      <div class="detail-row">
+        <span class="detail-label">Type</span>
+        <span class="detail-value">Achievement</span>
+      </div>
+
+      <div class="detail-row">
+        <span class="detail-label">Issued</span>
+        <span class="detail-value">18 November 2026</span>
+      </div>
+
+      <div class="detail-row">
+        <span class="detail-label">Certificate ID</span>
+        <span class="detail-value" id="cert-id">991dc86d-b78e-4b46-97b2-b9deb127f1b6</span>
+      </div>
+    </section>
 
     <footer class="footer">
-      <span>• Startocode</span>
-      <span>GI-KACE</span>
+      Verified via startocode.com &bull; This page confirms the authenticity of the certificate above.
     </footer>
   </main>
 
@@ -259,32 +217,24 @@
     const rawId = params.get("id") || VALID_ID;
     const scannedId = rawId.trim().replace(/[\[\]]+$/g, "");
 
-    const banner = document.getElementById("status-banner");
-    const icon = document.getElementById("status-icon");
-    const title = document.getElementById("status-title");
-    const badge = document.getElementById("status-badge");
-    const verdict = document.getElementById("verdict-text");
-    const resultValue = document.getElementById("result-value");
+    const statusSection = document.getElementById("status-section");
+    const statusIcon = document.getElementById("status-icon");
+    const statusTitle = document.getElementById("status-title");
+    const statusDesc = document.getElementById("status-desc");
     const certIdEl = document.getElementById("cert-id");
 
     certIdEl.textContent = scannedId;
 
     if (scannedId === VALID_ID) {
-      banner.classList.remove("invalid");
-      icon.textContent = "✓";
-      title.textContent = "VERIFIED";
-      badge.textContent = "VERIFIED";
-      resultValue.textContent = "VERIFIED";
-      verdict.innerHTML =
-        "<strong>VERIFIED:</strong> This certificate record is confirmed authentic for <strong>MANTEY JOSEPH</strong> under the <strong>One Million Coders Program (OMCP)</strong>.";
+      statusSection.classList.remove("invalid");
+      statusIcon.innerHTML = '<polyline points="20 6 9 17 4 12"></polyline>';
+      statusTitle.innerHTML = "Verified &bull; Valid";
+      statusDesc.textContent = "This certificate was issued by Startocode.";
     } else {
-      banner.classList.add("invalid");
-      icon.textContent = "✕";
-      title.textContent = "UNVERIFIED";
-      badge.textContent = "UNVERIFIED";
-      resultValue.textContent = "UNVERIFIED";
-      verdict.innerHTML =
-        "<strong>UNVERIFIED:</strong> The scanned ID does not match the registered verification ID for <strong>MANTEY JOSEPH</strong>.";
+      statusSection.classList.add("invalid");
+      statusIcon.innerHTML = '<line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line>';
+      statusTitle.textContent = "Unverified · Invalid";
+      statusDesc.textContent = "The certificate ID could not be verified for MANTEY JOSEPH.";
     }
   </script>
 </body>
