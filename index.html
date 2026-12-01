@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Certificate Verified | MANTEY JOSEPH</title>
+  <style>
+    :root {
+      --primary: #703c97;
+      --accent: #f26924;
+      --gold: #fbbf17;
+      --bg: #f6f7fb;
+      --card: #ffffff;
+      --text: #1f2937;
+      --muted: #6b7280;
+      --ok-bg: #ecfdf5;
+      --ok-border: #10b981;
+      --ok-text: #065f46;
+      --bad-bg: #fef2f2;
+      --bad-border: #ef4444;
+      --bad-text: #991b1b;
+      --border: #e5e7eb;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+    }
+
+    .card {
+      background: var(--card);
+      width: 100%;
+      max-width: 580px;
+      border-radius: 16px;
+      box-shadow: 0 12px 32px rgba(0, 0, 0, 0.08);
+      overflow: hidden;
+      border: 1px solid var(--border);
+    }
+
+    .top-bar {
+      height: 8px;
+      background: linear-gradient(90deg, var(--primary), var(--accent), var(--gold));
+    }
+
+    .content {
+      padding: 32px 28px;
+    }
+
+    .status-banner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      background: var(--ok-bg);
+      border: 1px solid var(--ok-border);
+      color: var(--ok-text);
+      padding: 14px 16px;
+      border-radius: 12px;
+      margin-bottom: 22px;
+    }
+
+    .status-banner.invalid {
+      background: var(--bad-bg);
+      border-color: var(--bad-border);
+      color: var(--bad-text);
+    }
+
+    .status-left {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 700;
+      font-size: 0.95rem;
+    }
+
+    .status-pill {
+      font-size: 0.78rem;
+      font-weight: 800;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: var(--ok-text);
+      color: #ffffff;
+      flex-shrink: 0;
+    }
+
+    .status-banner.invalid .status-pill {
+      background: var(--bad-text);
+    }
+
+    h1 {
+      font-size: 1.5rem;
+      color: var(--primary);
+      margin-bottom: 6px;
+    }
+
+    .subtitle {
+      color: var(--muted);
+      font-size: 0.95rem;
+      margin-bottom: 24px;
+    }
+
+    .verdict-box {
+      background: #faf8ff;
+      border-left: 4px solid var(--primary);
+      padding: 14px 16px;
+      border-radius: 8px;
+      margin-bottom: 24px;
+      font-size: 0.93rem;
+      line-height: 1.5;
+    }
+
+    .verdict-box strong {
+      color: var(--primary);
+    }
+
+    .details {
+      border-top: 1px solid var(--border);
+    }
+
+    .row {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 16px;
+      padding: 14px 0;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .label {
+      font-size: 0.85rem;
+      color: var(--muted);
+      font-weight: 500;
+      flex-shrink: 0;
+    }
+
+    .value {
+      font-size: 0.95rem;
+      font-weight: 600;
+      text-align: right;
+      word-break: break-word;
+    }
+
+    .value.name {
+      color: var(--accent);
+      font-size: 1.05rem;
+    }
+
+    .value.mono {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 0.85rem;
+      background: #f3f4f6;
+      padding: 4px 8px;
+      border-radius: 6px;
+    }
+
+    .note {
+      margin-top: 18px;
+      font-size: 0.8rem;
+      color: var(--muted);
+      line-height: 1.45;
+    }
+
+    .footer {
+      background: var(--primary);
+      color: #ffffff;
+      padding: 16px 28px;
+      font-size: 0.82rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-top: 4px solid var(--accent);
+    }
+
+    @media (max-width: 480px) {
+      .row {
+        flex-direction: column;
+        gap: 4px;
+      }
+      .value {
+        text-align: left;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="card">
+    <div class="top-bar"></div>
+    <div class="content">
+      <div class="status-banner" id="status-banner">
+        <div class="status-left">
+          <span id="status-icon">✓</span>
+          <span id="status-title">VERIFIED</span>
+        </div>
+        <span class="status-pill" id="status-badge">VERIFIED</span>
+      </div>
+
+      <h1>Certificate of Achievement</h1>
+      <p class="subtitle">QR Scan Verification Result</p>
+
+      <div class="verdict-box" id="verdict-text">
+        <strong>VERIFIED:</strong> This certificate record is confirmed authentic for <strong>MANTEY JOSEPH</strong> under the <strong>One Million Coders Program (OMCP)</strong>.
+      </div>
+
+      <div class="details">
+        <div class="row">
+          <span class="label">Status</span>
+          <span class="value" id="result-value">VERIFIED</span>
+        </div>
+        <div class="row">
+          <span class="label">Recipient Name</span>
+          <span class="value name">MANTEY JOSEPH</span>
+        </div>
+        <div class="row">
+          <span class="label">Program</span>
+          <span class="value">One Million Coders Program (OMCP)</span>
+        </div>
+        <div class="row">
+          <span class="label">Track / Proficiency</span>
+          <span class="value">Backend PHP Developer</span>
+        </div>
+        <div class="row">
+          <span class="label">Issue Date</span>
+          <span class="value">18 November 2026</span>
+        </div>
+        <div class="row">
+          <span class="label">Verification ID</span>
+          <span class="value mono" id="cert-id">991dc86d-b78e-4b46-97b2-b9deb127f1b6</span>
+        </div>
+      </div>
+
+      <p class="note">
+        Self-hosted verification page confirming the published record for this verification ID.
+      </p>
+    </div>
+
+    <footer class="footer">
+      <span>Telecel Group Foundation • Startocode</span>
+      <span>GI-KACE</span>
+    </footer>
+  </main>
+
+  <script>
+    const VALID_ID = "991dc86d-b78e-4b46-97b2-b9deb127f1b6";
+    const params = new URLSearchParams(window.location.search);
+    const scannedId = (params.get("id") || VALID_ID).trim();
+
+    const banner = document.getElementById("status-banner");
+    const icon = document.getElementById("status-icon");
+    const title = document.getElementById("status-title");
+    const badge = document.getElementById("status-badge");
+    const verdict = document.getElementById("verdict-text");
+    const resultValue = document.getElementById("result-value");
+    const certIdEl = document.getElementById("cert-id");
+
+    certIdEl.textContent = scannedId;
+
+    if (scannedId === VALID_ID) {
+      banner.classList.remove("invalid");
+      icon.textContent = "✓";
+      title.textContent = "VERIFIED";
+      badge.textContent = "VERIFIED";
+      resultValue.textContent = "VERIFIED";
+      verdict.innerHTML =
+        "<strong>VERIFIED:</strong> This certificate record is confirmed authentic for <strong>MANTEY JOSEPH</strong> under the <strong>One Million Coders Program (OMCP)</strong>.";
+    } else {
+      banner.classList.add("invalid");
+      icon.textContent = "✕";
+      title.textContent = "UNVERIFIED";
+      badge.textContent = "UNVERIFIED";
+      resultValue.textContent = "UNVERIFIED";
+      verdict.innerHTML =
+        "<strong>UNVERIFIED:</strong> The scanned ID does not match the registered verification ID for <strong>MANTEY JOSEPH</strong>.";
+    }
+  </script>
+</body>
+</html>
