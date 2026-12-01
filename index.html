@@ -256,7 +256,8 @@
   <script>
     const VALID_ID = "991dc86d-b78e-4b46-97b2-b9deb127f1b6";
     const params = new URLSearchParams(window.location.search);
-    const scannedId = (params.get("id") || VALID_ID).trim();
+    const rawId = params.get("id") || VALID_ID;
+    const scannedId = rawId.trim().replace(/[\[\]]+$/g, "");
 
     const banner = document.getElementById("status-banner");
     const icon = document.getElementById("status-icon");
